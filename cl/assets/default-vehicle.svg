@@ -1,0 +1,15 @@
+<svg width="640" height="360" viewBox="0 0 640 360" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="640" height="360" rx="32" fill="#EEF2F7"/>
+  <path d="M154 227C154 212.641 165.641 201 180 201H452C468.569 201 482 214.431 482 231V236H154V227Z" fill="#CAD3DE"/>
+  <path d="M223 145C228.822 132.391 241.451 124.313 255.339 124H367.746C381.17 124.302 393.413 131.871 399.539 143.82L424 191H201L223 145Z" fill="#D7DEE7"/>
+  <path d="M189 190H438C467.271 190 491 213.729 491 243V245H147V232C147 208.804 165.804 190 189 190Z" fill="#A8B6C5"/>
+  <rect x="233" y="139" width="70" height="42" rx="14" fill="#F8FBFF"/>
+  <rect x="311" y="139" width="79" height="42" rx="14" fill="#F8FBFF"/>
+  <circle cx="223" cy="246" r="35" fill="#7E8B99"/>
+  <circle cx="223" cy="246" r="16" fill="#E9EEF4"/>
+  <circle cx="419" cy="246" r="35" fill="#7E8B99"/>
+  <circle cx="419" cy="246" r="16" fill="#E9EEF4"/>
+  <rect x="153" y="230" width="44" height="10" rx="5" fill="#8D99A6"/>
+  <rect x="441" y="230" width="41" height="10" rx="5" fill="#8D99A6"/>
+  <path d="M115 290H525" stroke="#D3DBE5" stroke-width="8" stroke-linecap="round"/>
+</svg>

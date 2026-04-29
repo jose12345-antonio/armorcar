@@ -1,0 +1,17 @@
+
+
+.alert{
+
+}
+/* DISEÑO DE BLUE */
+.alert:hover {
+   /*
+    --ct-alert-color: #4f68db;
+    --ct-alert-bg: #dde2fa;
+    --ct-alert-border-color: #4f68db;
+    */
+    border-color: #151515;
+    color: #151515;
+}
+/* DISEÑO DE BLUE */
+  
